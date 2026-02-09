@@ -1,0 +1,15 @@
+{
+  "name": "zelda",
+  "displayName": "The Legend of Zelda",
+  "description": "Classic sound effects from The Legend of Zelda series",
+  "sounds": {
+    "SessionStart": { "file": "sounds/session-start.wav", "label": "Secret found!" },
+    "UserPromptSubmit": { "file": "sounds/user-prompt-submit.wav", "label": "Hey! Listen!" },
+    "Notification": { "file": "sounds/notification.wav", "label": "Rupee!" },
+    "Stop": { "file": "sounds/stop.wav", "label": "Item get!" },
+    "SubagentStart": { "file": "sounds/subagent-start.wav", "label": "Chest open!" },
+    "SubagentStop": { "file": "sounds/subagent-stop.wav", "label": "Item found!" },
+    "TaskCompleted": { "file": "sounds/task-completed.wav", "label": "Quest complete!" },
+    "SessionEnd": { "file": "sounds/session-end.wav", "label": "Farewell!" }
+  }
+}

@@ -33,6 +33,9 @@ cd claude-code-sound-packs
 | `cnc-generals-gla` | C&C Generals GLA Worker - "Okay, okay! I will work!", "AK-47s for everyone!" |
 | `cnc-generals-usa` | C&C Generals USA - "Made in the US of A!", "I've got a present for ya!" |
 | `cnc-generals-china` | C&C Generals China - "Let loose the juice!" |
+| `mario` | Super Mario - "Here we go!", "Okey-dokey!", "Yahoo!" |
+| `zelda` | The Legend of Zelda - "Hey! Listen!", secret jingles, item fanfares |
+| `metal-gear-solid` | Metal Gear Solid - Codec sounds, "Kept you waiting, huh?", alert "!" |
 
 ## Hook Events
 

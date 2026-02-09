@@ -1,0 +1,14 @@
+{
+  "format": "wav",
+  "source": "themushroomkingdom.net - Super Mario 64 voice clips and NES Super Mario Bros sound effects",
+  "files": [
+    { "url": "https://themushroomkingdom.net/sounds/wav/sm64/sm64_mario_here_we_go.wav", "target": "sounds/session-start.wav", "event": "SessionStart", "note": "Mario - Here we go!" },
+    { "url": "https://themushroomkingdom.net/sounds/wav/sm64/sm64_mario_okey-dokey.wav", "target": "sounds/user-prompt-submit.wav", "event": "UserPromptSubmit", "note": "Mario - Okey-dokey" },
+    { "url": "https://themushroomkingdom.net/sounds/wav/smb/smb_coin.wav", "target": "sounds/notification.wav", "event": "Notification", "note": "NES coin SFX" },
+    { "url": "https://themushroomkingdom.net/sounds/wav/smb/smb_stage_clear.wav", "target": "sounds/stop.wav", "event": "Stop", "note": "NES stage clear fanfare" },
+    { "url": "https://themushroomkingdom.net/sounds/wav/sm64/sm64_mario_lets_go.wav", "target": "sounds/subagent-start.wav", "event": "SubagentStart", "note": "Mario - Let's-a go!" },
+    { "url": "https://themushroomkingdom.net/sounds/wav/sm64/sm64_1-up.wav", "target": "sounds/subagent-stop.wav", "event": "SubagentStop", "note": "1-Up jingle" },
+    { "url": "https://themushroomkingdom.net/sounds/wav/sm64/sm64_mario_yahoo.wav", "target": "sounds/task-completed.wav", "event": "TaskCompleted", "note": "Mario - Yahoo!" },
+    { "url": "https://themushroomkingdom.net/sounds/wav/sm64/sm64_mario_mamma-mia.wav", "target": "sounds/session-end.wav", "event": "SessionEnd", "note": "Mario - Mamma-mia" }
+  ]
+}

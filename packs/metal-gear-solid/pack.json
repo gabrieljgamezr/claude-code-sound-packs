@@ -1,0 +1,15 @@
+{
+  "name": "metal-gear-solid",
+  "displayName": "Metal Gear Solid",
+  "description": "Codec sounds and Snake voice clips from Metal Gear Solid",
+  "sounds": {
+    "SessionStart": { "file": "sounds/session-start.wav", "label": "Codec call" },
+    "UserPromptSubmit": { "file": "sounds/user-prompt-submit.wav", "label": "Kept you waiting, huh?" },
+    "Notification": { "file": "sounds/notification.wav", "label": "Alert!" },
+    "Stop": { "file": "sounds/stop.wav", "label": "Transmission complete" },
+    "SubagentStart": { "file": "sounds/subagent-start.wav", "label": "Deploying" },
+    "SubagentStop": { "file": "sounds/subagent-stop.wav", "label": "Item acquired" },
+    "TaskCompleted": { "file": "sounds/task-completed.wav", "label": "Mission complete" },
+    "SessionEnd": { "file": "sounds/session-end.wav", "label": "Game over" }
+  }
+}

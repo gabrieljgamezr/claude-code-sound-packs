@@ -1,0 +1,15 @@
+{
+  "name": "mario",
+  "displayName": "Super Mario",
+  "description": "Mario voice clips from Super Mario 64 and classic NES sound effects",
+  "sounds": {
+    "SessionStart": { "file": "sounds/session-start.wav", "label": "Here we go!" },
+    "UserPromptSubmit": { "file": "sounds/user-prompt-submit.wav", "label": "Okey-dokey!" },
+    "Notification": { "file": "sounds/notification.wav", "label": "Coin!" },
+    "Stop": { "file": "sounds/stop.wav", "label": "Stage clear!" },
+    "SubagentStart": { "file": "sounds/subagent-start.wav", "label": "Let's-a go!" },
+    "SubagentStop": { "file": "sounds/subagent-stop.wav", "label": "1-Up!" },
+    "TaskCompleted": { "file": "sounds/task-completed.wav", "label": "Yahoo!" },
+    "SessionEnd": { "file": "sounds/session-end.wav", "label": "Mamma-mia!" }
+  }
+}
