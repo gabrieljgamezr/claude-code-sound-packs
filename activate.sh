@@ -41,7 +41,11 @@ if [[ $# -lt 1 ]]; then
     exit 1
 fi
 
-check_deps jq afplay
+check_deps jq
+if [[ -z "${PLAY_CMD:-}" ]]; then
+    error "No audio player found. Install aplay (alsa-utils), paplay (pulseaudio-utils), or ffplay (ffmpeg)."
+    exit 1
+fi
 
 pack_name="$1"
 validate_pack "$pack_name"
@@ -108,11 +112,11 @@ for event in "${SOUND_EVENTS[@]}"; do
 
     if [[ "$async_flag" == "true" ]]; then
         hook_entry=$(jq -n \
-            --arg cmd "afplay ${wav_path}" \
+            --arg cmd "${PLAY_CMD} ${wav_path}" \
             '[{"hooks": [{"type": "command", "command": $cmd}], "async": true}]')
     else
         hook_entry=$(jq -n \
-            --arg cmd "afplay ${wav_path}" \
+            --arg cmd "${PLAY_CMD} ${wav_path}" \
             '[{"hooks": [{"type": "command", "command": $cmd}]}]')
     fi
 

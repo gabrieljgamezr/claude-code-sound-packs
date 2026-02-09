@@ -20,6 +20,23 @@ CLAUDE_SETTINGS="${CLAUDE_DIR}/settings.json"
 SOUNDS_INSTALL_DIR="${CLAUDE_DIR}/hooks/sounds"
 ACTIVE_MANIFEST="${SOUNDS_INSTALL_DIR}/.active-pack.json"
 
+# Detect audio player based on OS
+case "$(uname -s)" in
+    Darwin) PLAY_CMD="afplay" ;;
+    Linux)
+        if command -v aplay &>/dev/null; then
+            PLAY_CMD="aplay"
+        elif command -v paplay &>/dev/null; then
+            PLAY_CMD="paplay"
+        elif command -v ffplay &>/dev/null; then
+            PLAY_CMD="ffplay -nodisp -autoexit"
+        else
+            PLAY_CMD=""
+        fi
+        ;;
+    *) PLAY_CMD="" ;;
+esac
+
 # Hook events managed by sound packs
 SOUND_EVENTS=("SessionStart" "UserPromptSubmit" "Notification" "Stop" "SubagentStart" "SubagentStop" "TaskCompleted" "SessionEnd")
 
@@ -93,7 +110,7 @@ check_deps() {
             case "$dep" in
                 jq) echo "  brew install jq" ;;
                 ffmpeg) echo "  brew install ffmpeg" ;;
-                afplay) echo "  (afplay is built into macOS)" ;;
+                afplay|aplay|paplay|ffplay) echo "  Install an audio player (afplay on macOS, aplay/paplay/ffplay on Linux)" ;;
                 *) echo "  Install $dep" ;;
             esac
         done

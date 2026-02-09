@@ -19,7 +19,11 @@ if [[ $# -lt 1 ]]; then
     exit 1
 fi
 
-check_deps jq afplay
+check_deps jq
+if [[ -z "${PLAY_CMD:-}" ]]; then
+    error "No audio player found. Install aplay (alsa-utils), paplay (pulseaudio-utils), or ffplay (ffmpeg)."
+    exit 1
+fi
 
 pack_name="$1"
 validate_pack "$pack_name"
@@ -65,7 +69,7 @@ for event in "${SOUND_EVENTS[@]}"; do
 
     if [[ -f "$wav_file" ]]; then
         echo -ne "  ${CYAN}${event}${NC}: \"${label}\" "
-        afplay "$wav_file"
+        $PLAY_CMD "$wav_file"
         echo -e "${GREEN}played${NC}"
     else
         echo -e "  ${YELLOW}${event}${NC}: \"${label}\" ${RED}(file missing)${NC}"
