@@ -7,7 +7,7 @@ Inspired by [Delba's post](https://x.com/delba_oliveira/status/20205150234127444
 ## Quick Start
 
 ```bash
-git clone https://github.com/your-username/claude-code-sound-packs.git
+git clone https://github.com/moonshot-partners/claude-code-sound-packs.git
 cd claude-code-sound-packs
 
 # Install a pack (copies sounds to ~/.claude/hooks/sounds/)
