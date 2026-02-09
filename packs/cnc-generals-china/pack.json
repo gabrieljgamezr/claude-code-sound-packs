@@ -1,0 +1,15 @@
+{
+  "name": "cnc-generals-china",
+  "displayName": "C&C Generals - China",
+  "description": "China faction voice lines from Command & Conquer: Generals. Uses Dragon Tank and mixed unit clips.",
+  "sounds": {
+    "SessionStart": { "file": "sounds/session-start.wav", "label": "Let loose the juice!" },
+    "UserPromptSubmit": { "file": "sounds/user-prompt-submit.wav", "label": "I will work" },
+    "Notification": { "file": "sounds/notification.wav", "label": "What do you want with me?" },
+    "Stop": { "file": "sounds/stop.wav", "label": "I am finished with the building" },
+    "SubagentStart": { "file": "sounds/subagent-start.wav", "label": "I will go" },
+    "SubagentStop": { "file": "sounds/subagent-stop.wav", "label": "I'm just a peasant" },
+    "TaskCompleted": { "file": "sounds/task-completed.wav", "label": "AK-47s for everyone!" },
+    "SessionEnd": { "file": "sounds/session-end.wav", "label": "I'm hungry" }
+  }
+}

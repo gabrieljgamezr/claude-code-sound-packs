@@ -1,0 +1,10 @@
+# Downloaded raw source files (OGG/MP3 originals before conversion)
+packs/*/raw/
+
+# macOS
+.DS_Store
+
+# Editor
+*.swp
+*.swo
+*~

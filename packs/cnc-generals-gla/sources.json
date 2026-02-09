@@ -1,0 +1,13 @@
+{
+  "format": "mp3",
+  "files": [
+    { "url": "https://www.myinstants.com/media/sounds/iworsei.mp3", "target": "sounds/session-start.wav", "event": "SessionStart" },
+    { "url": "https://www.myinstants.com/media/sounds/iworseh.mp3", "target": "sounds/user-prompt-submit.wav", "event": "UserPromptSubmit" },
+    { "url": "https://www.myinstants.com/media/sounds/iworseb.mp3", "target": "sounds/notification.wav", "event": "Notification" },
+    { "url": "https://www.myinstants.com/media/sounds/iworcob.mp3", "target": "sounds/stop.wav", "event": "Stop" },
+    { "url": "https://www.myinstants.com/media/sounds/iwormob.mp3", "target": "sounds/subagent-start.wav", "event": "SubagentStart" },
+    { "url": "https://www.myinstants.com/media/sounds/iworsee.mp3", "target": "sounds/subagent-stop.wav", "event": "SubagentStop" },
+    { "url": "https://www.myinstants.com/media/sounds/iangu1c.mp3", "target": "sounds/task-completed.wav", "event": "TaskCompleted" },
+    { "url": "https://www.myinstants.com/media/sounds/iworsef.mp3", "target": "sounds/session-end.wav", "event": "SessionEnd" }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "warcraft-peon",
+  "displayName": "Warcraft III - Orc Peon",
+  "description": "Orc Peon voice lines from Warcraft III",
+  "sounds": {
+    "SessionStart": { "file": "sounds/session-start.wav", "label": "Ready to work!" },
+    "UserPromptSubmit": { "file": "sounds/user-prompt-submit.wav", "label": "Zug zug" },
+    "Notification": { "file": "sounds/notification.wav", "label": "Hmmm?" },
+    "Stop": { "file": "sounds/stop.wav", "label": "Work complete!" },
+    "SubagentStart": { "file": "sounds/subagent-start.wav", "label": "I can do that" },
+    "SubagentStop": { "file": "sounds/subagent-stop.wav", "label": "Something need doing?" },
+    "TaskCompleted": { "file": "sounds/task-completed.wav", "label": "Work work" },
+    "SessionEnd": { "file": "sounds/session-end.wav", "label": "Okie dokie" }
+  }
+}

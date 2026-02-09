@@ -1,0 +1,15 @@
+{
+  "format": "ogg",
+  "source": "Wowhead CDN (wow.zamimg.com) - Warcraft III Reforged assets. Each sound ID (558118-558130) is a unique Peasant voice line.",
+  "notes": "The CDN serves one audio file per sound ID regardless of filename. The filename in the URL is ignored.",
+  "files": [
+    { "url": "https://wow.zamimg.com/sound-ids/live/enus/38/558118/PeasantReady1.ogg", "target": "sounds/session-start.wav", "event": "SessionStart", "note": "ID 558118 = Ready to work!" },
+    { "url": "https://wow.zamimg.com/sound-ids/live/enus/44/558124/PeasantYes3.ogg", "target": "sounds/user-prompt-submit.wav", "event": "UserPromptSubmit", "note": "ID 558124 = Yes, milord?" },
+    { "url": "https://wow.zamimg.com/sound-ids/live/enus/47/558127/PeasantWhat3.ogg", "target": "sounds/notification.wav", "event": "Notification", "note": "ID 558127 = What?" },
+    { "url": "https://wow.zamimg.com/sound-ids/live/enus/41/558121/PeasantBuildingComplete1.ogg", "target": "sounds/stop.wav", "event": "Stop", "note": "ID 558121" },
+    { "url": "https://wow.zamimg.com/sound-ids/live/enus/39/558119/PeasantCommand1.ogg", "target": "sounds/subagent-start.wav", "event": "SubagentStart", "note": "ID 558119" },
+    { "url": "https://wow.zamimg.com/sound-ids/live/enus/40/558120/PeasantWhat4.ogg", "target": "sounds/subagent-stop.wav", "event": "SubagentStop", "note": "ID 558120" },
+    { "url": "https://wow.zamimg.com/sound-ids/live/enus/43/558123/PeasantYes1.ogg", "target": "sounds/task-completed.wav", "event": "TaskCompleted", "note": "ID 558123" },
+    { "url": "https://wow.zamimg.com/sound-ids/live/enus/42/558122/PeasantPissed5.ogg", "target": "sounds/session-end.wav", "event": "SessionEnd", "note": "ID 558122 = Peasant Pissed" }
+  ]
+}

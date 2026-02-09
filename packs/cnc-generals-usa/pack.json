@@ -1,0 +1,15 @@
+{
+  "name": "cnc-generals-usa",
+  "displayName": "C&C Generals - USA",
+  "description": "USA faction voice lines from Command & Conquer: Generals. Uses Construction Dozer and Colonel Burton clips.",
+  "sounds": {
+    "SessionStart": { "file": "sounds/session-start.wav", "label": "Made in the US of A!" },
+    "UserPromptSubmit": { "file": "sounds/user-prompt-submit.wav", "label": "I will work" },
+    "Notification": { "file": "sounds/notification.wav", "label": "What do you want with me?" },
+    "Stop": { "file": "sounds/stop.wav", "label": "I am finished with the building" },
+    "SubagentStart": { "file": "sounds/subagent-start.wav", "label": "I will go" },
+    "SubagentStop": { "file": "sounds/subagent-stop.wav", "label": "I've got a present for ya!" },
+    "TaskCompleted": { "file": "sounds/task-completed.wav", "label": "AK-47s for everyone!" },
+    "SessionEnd": { "file": "sounds/session-end.wav", "label": "You change your mind often" }
+  }
+}
